@@ -47,10 +47,6 @@ I have also gained professional experience in adult education, working as a Lear
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express.js" />
 </a>
 
-<a href="https://nestjs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" />
-</a>
-
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" />
 </a>
@@ -59,24 +55,8 @@ I have also gained professional experience in adult education, working as a Lear
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" />
 </a>
 
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" />
-</a>
-
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" />
-</a>
-
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" />
-</a>
-
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
-</a>
-
-<a href="https://ddev.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ddev-colored.svg" width="36" height="36" alt="DDEV" />
 </a>
 
 <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer">
@@ -131,12 +111,12 @@ Stay tuned for updates!
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/Dungul020"><img src="https://github-readme-stats.vercel.app/api?username=Dungul020&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Dungul020's GitHub stats" /></a>
+<a href="http://www.github.com/LwaziDev25"><img src="https://github-readme-stats.vercel.app/api?username=LwaziDev25&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="LwaziDev25's GitHub stats" /></a>
 
-<a href="http://www.github.com/Dungul020"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Dungul020&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="http://www.github.com/LwaziDev25"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Dungul020&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-<a href="http://www.github.com/Dungul020"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=Dungul020&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%020Commits%20Graph" alt="GitHub Commits Graph" /></a>
+<a href="http://www.github.com/LwaziDev25"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=LwaziDev25&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%020Commits%20Graph" alt="GitHub Commits Graph" /></a>
 
-<a href="https://github.com/Dungul020" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dungul020&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="https://github.com/LwaziDev25" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LwaziDev25&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
 
