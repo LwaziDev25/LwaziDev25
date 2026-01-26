@@ -86,20 +86,18 @@ I have also gained professional experience in adult education, working as a Lear
 </p>
 
 ### 🖥️ Programming Languages  
-🔹HTML, CSS, JavaScript, Python, PHP,TypeScript,C++, SQL, PL/SQL
+🔹HTML,JavaScript, Python,SQL
 
 ### 🚀 Frameworks & Libraries  
-🔹React,Nestjs,Nodejs,Drupal,Bootstrap,Express,jQuery
+🔹React,Nodejs,Bootstrap,Express
 
 ### 🗄️ Databases  
-🔹MySQL,MongoDB,Oracle,Postgresql.
+🔹MySQL& MongoDB
 
 ### 🌐 Web Technologies  
-🔹REST APIs,GraphQL
+🔹REST APIs
 
-### 🛠️ DevOps & Tools  
 
-🔹Azure,Linux,Docker,Google analytics
 
 
 
@@ -111,9 +109,6 @@ I have also gained professional experience in adult education, working as a Lear
 I'm currently building **MyChatt**, a real-time chat application using the **MERN stack** and **Socket.io**.  
 Stay tuned for updates!  
 
-### 📌 Projects & Contributions  
-I’ve worked on diverse projects, from university assignments to industry-level applications.  
-Check out my repositories to see what I’m currently building!
 
 ### Lets Connect
 
@@ -144,5 +139,4 @@ Check out my repositories to see what I’m currently building!
 
 <a href="https://github.com/Dungul020" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dungul020&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
-### Education
-🔹Bachelor of Commerce degree in Information Systems-University of the Western Cape
+
