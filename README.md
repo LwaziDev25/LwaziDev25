@@ -3,11 +3,15 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Software developer
 -------------
 
-I'm a Software Developer  with more than 1 year of industry experience and a BCom in Information Systems. My passion for coding started when I was a kid ,I had spent 4 years in university honing my skills, working on various projects, and exploring different languages and frameworks
+I am an aspiring software developer with an academic background in Physics, having previously studied towards a Bachelor of Science in Physics at the University of the Western Cape (UWC). Due to challenges arising during the post-COVID period, I was unfortunately unable to continue with my studies.
+
+Since then, I have remained actively engaged in the STEM field, spending most of my time tutoring learners in mathematics and science. This experience strengthened my analytical thinking, problem-solving abilities, and communication skills.
+
+I have also gained professional experience in adult education, working as a Learning and Development Practitioner, where I supported skills development initiatives and learner growth. Through this role, I developed a strong interest in technology-driven learning solutions and software development, which I am now pursuing with dedication.
 
 * 🌍  I'm based in Cape Town
-* ✉️  You can contact me at [kwenzodungulu@gmail.com](mailto:kwenzodungulu@gmail.com)
-* 🧠  I'm learning C#
+* ✉️  You can contact me at [nicholasmtha42@gmail.com](nicholasmtha42@gmail.com)
+* 🧠  I'm learning C#,JavaScript and Python
 * 🤝  I'm open to collaborating on any Projects
 
 
