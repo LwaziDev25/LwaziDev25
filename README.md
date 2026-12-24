@@ -1,118 +1,245 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Lwazi Maphuko
 ===========================================================================================================================================
-Software developer
--------------
 
-I am an aspiring software developer with an academic background in Physics, having previously studied towards a Bachelor of Science in Physics at the University of the Western Cape (UWC). Due to challenges arising during the post-COVID period, I was unfortunately unable to continue with my studies.
+🔐 Aspiring SOC Analyst | Identity & Access Management (IAM) | Cybersecurity Enthusiast
 
-Since then, I have remained actively engaged in the STEM field, spending most of my time tutoring learners in mathematics and science. This experience strengthened my analytical thinking, problem-solving abilities, and communication skills.
+📍 Cape Town, South Africa 🇿🇦
 
-I have also gained professional experience in adult education, working as a Learning and Development Practitioner, where I supported skills development initiatives and learner growth. Through this role, I developed a strong interest in technology-driven learning solutions and software development, which I am now pursuing with dedication.
+Welcome to my GitHub profile!
 
-* 🌍  I'm based in Cape Town
-* ✉️  You can contact me at [nicholasmtha42@gmail.com](nicholasmtha42@gmail.com)
-* 🧠  I'm learning C#,JavaScript and Python
-* 🤝  I'm open to collaborating on any Projects
+I'm an aspiring cybersecurity professional with a strong interest in Security Operations (SOC), Identity and Access Management (IAM), threat detection, and incident response.
+
+My journey into cybersecurity is driven by curiosity, continuous learning, and a passion for understanding how organisations protect their systems, networks, identities, and information.
+
+I'm currently building my technical skills through hands-on labs, cybersecurity investigations, industry certifications, and practical projects.
+
+This GitHub profile documents my learning journey, challenges, investigations, and technical development.
+
+---
+
+## 🎯 My Career Goals
+
+My goal is to build a career as a:
+
+🛡️ **Security Operations Centre (SOC) Analyst**
+
+🔑 **Identity and Access Management (IAM) Analyst**
+
+I'm particularly interested in:
+
+- Security monitoring and alert investigation
+- Threat detection and incident response
+- Security Information and Event Management (SIEM)
+- Identity and access management
+- Authentication and authorisation
+- Privileged Access Management (PAM)
+- Microsoft Entra ID
+- Security automation
+- Vulnerability assessment
+- Cloud security
+
+---
+
+## 🏆 Certifications & Training
+
+✅ CompTIA Security+
+
+✅ CompTIA A+ Core 1
+
+✅ Microsoft Azure Fundamentals (AZ-900)
+
+✅ Microsoft Security, Compliance, and Identity Fundamentals (SC-900)
+
+✅ Cisco Networking Academy CyberOps Associate Course
+
+📚 Currently developing my cybersecurity knowledge through practical training and independent learning.
+
+---
+
+## 🛠️ Technical Skills
+
+### 🔍 Security Operations
+
+- Security alert investigation
+- Incident triage
+- Security event analysis
+- Basic threat hunting
+- MITRE ATT&CK Framework
+- Incident documentation
+- Security monitoring fundamentals
+
+### 🔑 Identity & Access Management
+
+- Identity and access management fundamentals
+- Authentication and authorisation
+- Role-Based Access Control (RBAC)
+- Microsoft Entra ID fundamentals
+- Multi-Factor Authentication (MFA)
+- Active Directory fundamentals
+- Privileged access security concepts
+
+### 🌐 Networking & Security
+
+- TCP/IP
+- DNS and DHCP
+- Network troubleshooting
+- Network scanning
+- Vulnerability assessment fundamentals
+- Cryptography and PKI
+- Digital certificates
+
+### 💻 Tools & Technologies
+
+- Microsoft Azure
+- Windows Server
+- Active Directory
+- Kali Linux
+- Nmap
+- Wireshark
+- Sysinternals Suite
+- Windows PowerShell
+- Linux
+- Git and GitHub
+
+### 👨‍💻 Programming
+
+Currently developing my skills in:
+
+- Python
+- Java
+- SQL
+- Bash scripting
+
+---
+
+## 🔬 My Cybersecurity Projects
+
+### 🛡️ 1. SOC Alert Investigation
+
+Investigated security alerts in a simulated SOC environment.
+
+**Activities included:**
+
+- Reviewing security alerts
+- Investigating suspicious processes
+- Analysing system activity
+- Documenting investigation findings
+- Identifying false positives
+- Closing investigation cases
+
+**Key Learning:**
+
+Understanding how SOC analysts investigate alerts and distinguish legitimate activity from potential security threats.
+
+### 🔐 2. Cryptographic Solutions Lab
+
+Explored Public Key Infrastructure (PKI) and digital certificate management.
+
+**Activities included:**
+
+- Exploring Active Directory Certificate Services
+- Identifying enterprise root CA certificates
+- Using Windows Certificate Manager
+- Exporting X.509 certificates
+- Troubleshooting certificate management commands
+
+**Key Learning:**
+
+Understanding how digital certificates support trust and secure communication between systems.
+
+### 🌐 3. Network Security & Reconnaissance
+
+Developing practical networking and security assessment skills.
+
+**Topics explored:**
+
+- Network discovery
+- Port scanning
+- Service identification
+- Network traffic analysis
+- Basic vulnerability assessment
+
+**Tools:**
+
+Nmap | Kali Linux | Wireshark
+
+### 🔎 4. Cybersecurity Investigations
+
+Documenting practical security investigations and exercises involving:
+
+- Suspicious email analysis
+- Malware-related alerts
+- Social engineering
+- Attack vectors
+- Security event investigation
+- MITRE ATT&CK
+
+---
+
+## 📚 Currently Learning
+
+I'm continuously strengthening my knowledge in:
+
+🔹 SOC operations and incident response
+
+🔹 Microsoft Sentinel and SIEM technologies
+
+🔹 Microsoft Entra ID and IAM
+
+🔹 Active Directory security
+
+🔹 Threat detection and analysis
+
+🔹 Python for cybersecurity
+
+🔹 Cloud security
+
+🔹 Security automation
+
+---
+
+## 📂 Why I Document My Learning
+
+I believe that learning becomes more valuable when it is documented and shared.
+
+Through this GitHub profile, I aim to:
+
+✅ Track my technical development
+
+✅ Demonstrate practical cybersecurity skills
+
+✅ Share lessons learnt from hands-on labs
+
+✅ Build a portfolio of security investigations
+
+✅ Connect with other cybersecurity learners
+
+✅ Learn from experienced cybersecurity professionals
+
+Every project represents another step towards becoming a cybersecurity professional.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always open to:
+
+- Cybersecurity learning opportunities
+- SOC and IAM career opportunities
+- Technical discussions
+- Cybersecurity mentorship
+- Collaboration on security projects
+- Connecting with other cybersecurity enthusiasts
+
+📍 Cape Town, South Africa
+
+💻 GitHub: https://github.com/LwaziDev25
 
 
-  ### 💻 What I Do  
-- 🔹 **Back-End Engineering Enthusiast** – I love building scalable, efficient, and robust systems.  
-- 🔹 **Full-Stack Capable** – While my heart is in the back end, I can handle front-end work too.  
-- 🔹 **Continuous Learner** – Always exploring new technologies to level up my skills.  
-
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://www.oracle.com/uk/index.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a></a></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" />
-</a>
-
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" />
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" />
-</a>
-
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express.js" />
-</a>
-
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" />
-</a>
-
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" />
-</a>
-
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
-</a>
-
-<a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" width="36" height="36" alt="Microsoft Azure" />
-</a>
-
-</p>
-
-### 🖥️ Programming Languages  
-🔹HTML,JavaScript, Python,SQL
-
-### 🚀 Frameworks & Libraries  
-🔹React,Nodejs,Bootstrap,Express
-
-### 🗄️ Databases  
-🔹MySQL& MongoDB
-
-### 🌐 Web Technologies  
-🔹REST APIs
 
 
 
 
 
-
-
-
-
-### 🛠️ Current Project  
-I'm currently building **MyChatt**, a real-time chat application using the **MERN stack** and **Socket.io**.  
-Stay tuned for updates!  
-
-
-### Lets Connect
-
-
-<p align="left">
-  <a href="https://www.github.com/LwaziDev25" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
-    </picture>
-  </a>
- 
-  <a href="https://www.linkedin.com/in/lwazi-maphuko-810136324" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
-  </a>
-</p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/LwaziDev25"><img src="https://github-readme-stats.vercel.app/api?username=LwaziDev25&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="LwaziDev25's GitHub stats" /></a>
-
-<a href="http://www.github.com/LwaziDev25"><img src="https://github-readme-streak-stats.herokuapp.com/?user=LwaziDev25&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="http://www.github.com/LwaziDev25"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=LwaziDev25&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%020Commits%20Graph" alt="GitHub Commits Graph" /></a>
-
-<a href="https://github.com/LwaziDev25" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LwaziDev25&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
 
